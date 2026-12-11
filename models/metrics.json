@@ -1,0 +1,234 @@
+{
+  "holdout_people": {
+    "samples": 527,
+    "positives": 119,
+    "base_rate": 0.2258,
+    "roc_auc": 0.7543,
+    "pr_auc": 0.4463,
+    "brier": 0.1621,
+    "threshold": 0.125,
+    "precision": 0.4179,
+    "recall": 0.7059,
+    "f1": 0.525,
+    "calibration": [
+      {
+        "bin_low": 0.0,
+        "bin_high": 0.2,
+        "count": 397,
+        "mean_predicted": 0.06378445980599357,
+        "observed_rate": 0.163727959697733
+      },
+      {
+        "bin_low": 0.2,
+        "bin_high": 0.4,
+        "count": 87,
+        "mean_predicted": 0.29243710675129764,
+        "observed_rate": 0.367816091954023
+      },
+      {
+        "bin_low": 0.4,
+        "bin_high": 0.6,
+        "count": 36,
+        "mean_predicted": 0.48681352078978307,
+        "observed_rate": 0.4722222222222222
+      },
+      {
+        "bin_low": 0.6,
+        "bin_high": 0.8,
+        "count": 6,
+        "mean_predicted": 0.6579171574089822,
+        "observed_rate": 0.6666666666666666
+      },
+      {
+        "bin_low": 0.8,
+        "bin_high": 1.0,
+        "count": 1,
+        "mean_predicted": 0.8084607961669866,
+        "observed_rate": 1.0
+      }
+    ]
+  },
+  "holdout_people_baseline": {
+    "samples": 527,
+    "positives": 119,
+    "base_rate": 0.2258,
+    "roc_auc": 0.6023,
+    "pr_auc": 0.2774,
+    "brier": 0.2951,
+    "threshold": 0.592,
+    "precision": 0.31,
+    "recall": 0.5966,
+    "f1": 0.408,
+    "calibration": [
+      {
+        "bin_low": 0.0,
+        "bin_high": 0.2,
+        "count": 21,
+        "mean_predicted": 0.16466094285714286,
+        "observed_rate": 0.23809523809523808
+      },
+      {
+        "bin_low": 0.2,
+        "bin_high": 0.4,
+        "count": 124,
+        "mean_predicted": 0.3086208112903226,
+        "observed_rate": 0.12903225806451613
+      },
+      {
+        "bin_low": 0.4,
+        "bin_high": 0.6,
+        "count": 159,
+        "mean_predicted": 0.4922631698113208,
+        "observed_rate": 0.18867924528301888
+      },
+      {
+        "bin_low": 0.6,
+        "bin_high": 0.8,
+        "count": 147,
+        "mean_predicted": 0.6920692585034014,
+        "observed_rate": 0.29931972789115646
+      },
+      {
+        "bin_low": 0.8,
+        "bin_high": 1.0,
+        "count": 76,
+        "mean_predicted": 0.8597573157894738,
+        "observed_rate": 0.3157894736842105
+      }
+    ]
+  },
+  "in_sample": {
+    "samples": 1754,
+    "positives": 316,
+    "base_rate": 0.1802,
+    "roc_auc": 0.8573,
+    "pr_auc": 0.5545,
+    "brier": 0.1159,
+    "threshold": 0.161,
+    "precision": 0.4806,
+    "recall": 0.6677,
+    "f1": 0.5589,
+    "calibration": [
+      {
+        "bin_low": 0.0,
+        "bin_high": 0.2,
+        "count": 1387,
+        "mean_predicted": 0.05560580676223366,
+        "observed_rate": 0.09444844989185291
+      },
+      {
+        "bin_low": 0.2,
+        "bin_high": 0.4,
+        "count": 241,
+        "mean_predicted": 0.293193246907648,
+        "observed_rate": 0.42738589211618255
+      },
+      {
+        "bin_low": 0.4,
+        "bin_high": 0.6,
+        "count": 109,
+        "mean_predicted": 0.4849039731922416,
+        "observed_rate": 0.6055045871559633
+      },
+      {
+        "bin_low": 0.6,
+        "bin_high": 0.8,
+        "count": 17,
+        "mean_predicted": 0.6544590706017192,
+        "observed_rate": 0.9411764705882353
+      }
+    ]
+  },
+  "unseen_organisation": {
+    "samples": 1201,
+    "positives": 269,
+    "base_rate": 0.224,
+    "roc_auc": 0.7496,
+    "pr_auc": 0.4414,
+    "brier": 0.1646,
+    "threshold": 0.112,
+    "precision": 0.4054,
+    "recall": 0.6134,
+    "f1": 0.4882,
+    "calibration": [
+      {
+        "bin_low": 0.0,
+        "bin_high": 0.2,
+        "count": 962,
+        "mean_predicted": 0.058781656266161185,
+        "observed_rate": 0.1683991683991684
+      },
+      {
+        "bin_low": 0.2,
+        "bin_high": 0.4,
+        "count": 161,
+        "mean_predicted": 0.2871309009129638,
+        "observed_rate": 0.37267080745341613
+      },
+      {
+        "bin_low": 0.4,
+        "bin_high": 0.6,
+        "count": 63,
+        "mean_predicted": 0.47058679668173586,
+        "observed_rate": 0.6349206349206349
+      },
+      {
+        "bin_low": 0.6,
+        "bin_high": 0.8,
+        "count": 15,
+        "mean_predicted": 0.6609315377554703,
+        "observed_rate": 0.4666666666666667
+      }
+    ]
+  },
+  "unseen_organisation_baseline": {
+    "samples": 1201,
+    "positives": 269,
+    "base_rate": 0.224,
+    "roc_auc": 0.6016,
+    "pr_auc": 0.3269,
+    "brier": 0.2681,
+    "threshold": 0.543,
+    "precision": 0.3058,
+    "recall": 0.5911,
+    "f1": 0.403,
+    "calibration": [
+      {
+        "bin_low": 0.0,
+        "bin_high": 0.2,
+        "count": 43,
+        "mean_predicted": 0.16196570232558138,
+        "observed_rate": 0.23255813953488372
+      },
+      {
+        "bin_low": 0.2,
+        "bin_high": 0.4,
+        "count": 306,
+        "mean_predicted": 0.3217233921568628,
+        "observed_rate": 0.16993464052287582
+      },
+      {
+        "bin_low": 0.4,
+        "bin_high": 0.6,
+        "count": 446,
+        "mean_predicted": 0.49401156771300453,
+        "observed_rate": 0.17713004484304934
+      },
+      {
+        "bin_low": 0.6,
+        "bin_high": 0.8,
+        "count": 330,
+        "mean_predicted": 0.6869402363636364,
+        "observed_rate": 0.2878787878787879
+      },
+      {
+        "bin_low": 0.8,
+        "bin_high": 1.0,
+        "count": 76,
+        "mean_predicted": 0.8556738947368421,
+        "observed_rate": 0.4342105263157895
+      }
+    ]
+  },
+  "note": "Promotions in the simulation are sampled from a latent score plus noise, so perfect prediction is impossible by construction. Treat these numbers as evidence the pipeline works and beats its own baseline, not as an estimate of performance on a real HR system."
+}
